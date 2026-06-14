@@ -1,0 +1,27 @@
+%btn {
+    border-radius: 5px;
+    color: white;
+    padding: 5px 20px;
+    cursor: pointer;
+}
+.btn-primary {
+    background-color: $main-color;
+    @extend %btn ;
+    transition: 0.5s;
+
+    &:hover {
+        background-color: darken($main-color , 15%);
+    }
+
+
+}
+
+.btn-danger {
+      background-color:$secand-color;
+    @extend %btn ;
+    transition: 0.5s;
+
+    &:hover {
+        background-color: darken($secand-color, 15%);
+    }
+}

@@ -1,0 +1,119 @@
+footer {
+    position: relative;
+   
+    &::before {
+         @include image-cover(url("../../assets/images/francesca-saraco-_dS27XGgRyQ-unsplash\ \(1\).jpg")); 
+         top: 0;
+         right: 0;
+         left: 0;
+         bottom: 0;
+         position: absolute;
+         opacity: 0.4;
+         content: "";
+         z-index: -1;
+        
+
+    }
+    .content {
+        @include contanier();
+        background-color: white;
+        border-top: 2px solid $secand-color;
+        border-radius: 0 0 40px 40px;
+        display:  grid;
+        grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+        gap: 30px;
+        padding-top: 15px;
+        padding-bottom: 30px;
+        margin-bottom: 30px;
+        
+         div:nth-child(2) {
+                    border-left: 2px solid #ccc9c9;
+                    border-right: 2px solid #ccc9c9;
+                }
+
+          .inner-content {
+                @include flexbox(center,center,row-reverse);
+                gap: 20px;
+                h5 {
+                    margin-bottom: 5px;
+                }
+                a {
+                    color: rgba(128, 128, 128, 0.707);
+                     i {
+                    font-size: 30px;
+                    color: $secand-color;
+                }
+                }
+
+               
+    }
+
+    }
+
+    .inner-footer {
+        @include contanier();
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+        gap: 20px;
+
+        .logo {
+            width: 100px;
+            margin-bottom: 15px;
+        }
+        h3 {
+            color: $main-color;
+            margin-bottom: 15px;
+        }
+        p {
+            font-size: 14px ;
+            color: #3d3c3c;
+        }
+        li {
+            margin-bottom: 40px;
+            border-bottom: 1px solid rgba(81, 80, 80, 0.61);
+            width: 70%;
+            a {
+               color: #3d3c3c;
+               transition: 0.5s;
+               &:hover {
+                color: $secand-color;
+                font-size: 20px;
+                font-weight: bold
+               }
+            }
+        }
+        form {
+            @include flexbox(center,center,column);
+            input {
+                border: none;
+                outline: none;
+                height: 40px;
+                padding: 10px;
+                margin-bottom: 10px;
+                width: 100%;
+                border-radius: 5px;
+
+            }
+            button {
+                width: 100%;
+            }
+
+        }
+        .icons {
+            margin-top: 30px;
+            display: flex;
+            gap: 40px;
+            i {
+                color: $main-color;
+                font-size: 25px;
+                transition: 0.5s;
+                &:hover {
+                    scale: 1.05;
+                    filter: grayscale(1);
+                }
+            }
+        }
+    } 
+
+   
+}
